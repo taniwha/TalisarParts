@@ -66,6 +66,7 @@
       <_ModFiles Include="$(RepoRoot)\GameData\TalisarParts\**\*" Exclude="$(RepoRoot)\GameData\TalisarParts\**\*.blend*" />
     </ItemGroup>
     <Copy SourceFiles="@(_ModFiles)" DestinationFiles="@(_ModFiles->'$(KSPDIR)\GameData\TalisarParts\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(RepoRoot)\TalisarParts.version" DestinationFolder="$(KSPDIR)\GameData\TalisarParts" SkipUnchangedFiles="true" />
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(KSPDIR)\GameData\TalisarParts\Plugins" SkipUnchangedFiles="true" />
     <Copy SourceFiles="$(RepoRoot)\Assets\Talisar_N.png;$(RepoRoot)\Assets\Talisar_S.png" DestinationFolder="$(KSPDIR)\GameData\TalisarParts\Textures" SkipUnchangedFiles="true" />
     <Message Importance="high" Text="TalisarParts $(InformationalVersion) deployed to $(KSPDIR)\GameData\TalisarParts" />

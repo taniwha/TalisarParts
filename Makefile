@@ -20,6 +20,7 @@ SUBDIRS=Assets GameData Source
 
 DATA	:= \
 	README.md \
+	TalisarParts.version \
 	$e
 
 all clean:
