@@ -36,6 +36,14 @@ To view a copy of this license, visit https://opensource.org/licenses/BSD-3-Clau
 ----------
 **Changelog:**
 
+Unreleased, for KSP 1.8 and higher
+* Structural trusses are back to their intended size. They are now 25% larger, so check existing craft that use them.
+* Rebalanced the mass of the 3.75m cargo parts, mini trusses, toroidal tank hubs and radial mounts to scale like stock parts. This changes the mass and delta-v of existing craft.
+* Mini trusses now cost half as much.
+* Fixed the lag when picking up fairings in the editor.
+* The variant colors of the tanks can now be translated.
+* The Talisar filter no longer leaves a destroyed object behind when changing scenes.
+
 v1.2.1 for KSP 1.4
 * Gave all parts more stock-alike tolerances.
 * Fairings now use the stock variants.
