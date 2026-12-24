@@ -15,8 +15,8 @@ Source Code: https://github.com/taniwha/TalisarParts
 
 **Install Instructions:**
 1. Delete any existing TalisarParts folder in your KSP/GameData folder.
-2. Download Modular Fuel Tanks and install into your KSP/GameData folder.
-3. Extract this archive to your KSP/GameData folder.
+2. Extract this archive to your KSP/GameData folder.
+3. Optional: install Modular Fuel Tanks if you want to change the contents of the spherical and toroidal tanks.
 
 **Credits:**
 * Talisar for creating these parts.
@@ -43,6 +43,10 @@ v1.4.0 for KSP 1.8 and higher
 * Fixed the lag when picking up fairings in the editor.
 * The variant colors of the tanks can now be translated.
 * The Talisar filter no longer leaves a destroyed object behind when changing scenes.
+* Added support for EVA construction and inventories (KSP 1.11 and higher). The 3.75m cargo parts and larger tanks can not be moved, like in stock.
+* The command pod now has an inventory, and its crash tolerance is lowered to match the stock Mk1-3 pod.
+* The command pod can now be controlled in reverse, with a second control point.
+* Added a silver variant to the fairings (KSP 1.10 and higher).
 
 v1.3.0 for KSP 1.8
 * Update for KSP 1.8
