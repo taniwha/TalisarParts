@@ -1,7 +1,12 @@
 {
   "NAME": "Talisar Parts",
   "URL": "https://raw.githubusercontent.com/taniwha/TalisarParts/master/TalisarParts.version",
-  "DOWNLOAD": "https://forum.kerbalspaceprogram.com/index.php?/topic/116849-122-talisar-parts-v102/",
+  "DOWNLOAD": "https://github.com/taniwha/TalisarParts/releases/latest",
+  "GITHUB": {
+    "USERNAME": "taniwha",
+    "REPOSITORY": "TalisarParts",
+    "ALLOW_PRE_RELEASE": false
+  },
   "VERSION": {
     "MAJOR": 1,
     "MINOR": 4,
